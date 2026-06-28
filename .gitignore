@@ -1,0 +1,19 @@
+*.iml
+.gradle/
+.idea/
+local.properties
+google-services.json
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Production signing material must never be committed.
+release/private/
+*.jks
+*.keystore
+
+# Publish APKs as release assets, not as source-control blobs.
+release/*.apk
+release/*.idsig

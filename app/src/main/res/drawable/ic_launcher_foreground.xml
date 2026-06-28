@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Circuit-style frame: fitness hardware plus intelligent coaching. -->
+    <path
+        android:fillColor="#1769FF"
+        android:pathData="M29,29 L43,20 L47,25 L34,33 L29,39 L24,36 Z M79,29 L65,20 L61,25 L74,33 L79,39 L84,36 Z M29,79 L43,88 L47,83 L34,75 L29,69 L24,72 Z M79,79 L65,88 L61,83 L74,75 L79,69 L84,72 Z" />
+    <!-- Strong, simple dumbbell silhouette that remains legible at small sizes. -->
+    <path
+        android:fillColor="#2387FF"
+        android:pathData="M25,48 L31,48 L31,44 L38,44 L38,64 L31,64 L31,60 L25,60 Z M83,48 L77,48 L77,44 L70,44 L70,64 L77,64 L77,60 L83,60 Z M38,51 L70,51 L70,57 L38,57 Z" />
+    <!-- AI coaching spark. -->
+    <path
+        android:fillColor="#39F2B3"
+        android:pathData="M54,32 C55,38 58,41 64,42 C58,43 55,46 54,52 C53,46 50,43 44,42 C50,41 53,38 54,32 Z" />
+    <path
+        android:fillColor="#2387FF"
+        android:pathData="M51,17 L57,17 L57,23 L51,23 Z M51,85 L57,85 L57,91 L51,91 Z" />
+</vector>
